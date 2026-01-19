@@ -1,0 +1,14 @@
+# Portfolio Website Robots.txt
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /login/
+Disallow: /api/
+
+Sitemap: https://yourdomain.com/sitemap.xml
+
+# Crawl delay
+Crawl-delay: 2
+
+# Host
+Host: http://localhost:3000
